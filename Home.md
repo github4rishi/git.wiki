@@ -93,7 +93,7 @@
     set config values:
     To know who is checking in/checking out?
     
-    git config --global [user.name](http://user.name/) "<<firstname lastname>>"
+    git config --global [user.name] "<<firstname lastname>>"
     git config --global user.email "<<email-id>>"
 
    For instance,
@@ -102,6 +102,8 @@
 
    git config --global user.email "rishi.r.kapoor@oracle.com"
 
+    check values set:
+    git config --list
     check values set:
     git config --list
 
