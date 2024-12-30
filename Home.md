@@ -1,4 +1,5 @@
-How to rebase/refresh the feature branch?
+1. How to rebase/refresh the feature branch?
+
              a. First, checkout to the master branch and pull all the latest changes to the master.
 
              >git checkout master
@@ -29,7 +30,7 @@ How to rebase/refresh the feature branch?
 
           Ctrl + tilde key (~) = press both these keys to open a command line interface to execute any GIT commands.
 
-           
+    
 
           
 
@@ -85,7 +86,7 @@ How to rebase/refresh the feature branch?
 
 
 
- 4  First-time setup, set basic configuration values.
+ 4.  First-time setup, set basic configuration values.
     yum install git
     git --version
     
